@@ -94,13 +94,6 @@ research-volunteers:
     website:  https://www.linkedin.com/in/ugurcandogrucam/
     url:  https://www.linkedin.com/in/ugurcandogrucam/
     github: https://github.com/ugurcan2306
-  - name: Arda Sarıtaş 
-    img: /img/people/arda_saritas_.png
-    desc: BSc from Information Systems and Technologies, Bilkent University <br> Software Analytics
-    website: https://www.linkedin.com/in/saritasarda/
-    url: https://www.linkedin.com/in/saritasarda/
-    github: https://github.com/ardasaritas
-    twitter: https://x.com/saritas_dev
   - name: Ansuman Mullick 
     img: /img/people/ANSHUMAN_MULLICK_.jpg
     desc: BSc from Computer Science, Bilkent University <br> Knowledge Graphs and Ontology-Driven Information Extraction
@@ -650,6 +643,13 @@ former-members:
     website: https://www.linkedin.com/in/tevfik-emre-sungur/
     url: https://www.linkedin.com/in/tevfik-emre-sungur/
     github: https://github.com/7evf0
+  - name: Arda Sarıtaş 
+    img: /img/people/arda_saritas_.png
+    desc: BSc from Information Systems and Technologies, Bilkent University <br> Software Analytics
+    website: https://www.linkedin.com/in/saritasarda/
+    url: https://www.linkedin.com/in/saritasarda/
+    github: https://github.com/ardasaritas
+    twitter: https://x.com/saritas_dev
 ---
 
 {% include list-circles.html items=page.PI%}
