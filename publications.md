@@ -15,9 +15,37 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
+<a href="https://link.springer.com/chapter/10.1007/978-3-032-36590-3_25">LLM Firewall: Private LLM Program Repair Using Hybrid Intent Inference</a>
+<br><i>Giray Akyol, İlke Latifoğlu, Atakan Kaya, Eray Tüzün</i>
+<br> Euromicro Conference on Software Engineering and Advanced Applications (SEAA 2026)
+<br><button data-toggle="collapse" data-target="#demo78">See Abstract</button><br>
+
+            <div id="demo78" class="collapse">
+            Context:
+Tools based on Large Language Models (LLMs) are rapidly transforming Software Engineering (SE). Despite their benefits, the prevalent cloud-hosted deployment of LLM tools for SE necessitates transmitting sensitive proprietary code, posing a substantial privacy risk.
+
+Objective:
+We propose an “LLM Firewall” as a novel system designed to reconcile these two points. 
+
+Methods:
+It works as an intermediate layer between the local environment and cloud LLMs using a mix of masking, obfuscation and intent inference. The system is adaptable by having eight configurations to suit different privacy and utility requirements. The firewall was evaluated on code repair tasks using a subset of the Defects4J dataset, consisting of six projects and 213 bug repair tasks, via three models: Gemini 2.5 Flash-Lite, Llama Scout and GPT-5.2.
+
+Results:
+The intent inference based approach shows a less than 3% drop (from 23.01% to 20.03%) in code repair performance on average across three models while having considerably less information leakage compared to sending the full context. The drop in information leakage is evidenced by more than a 45x drop in model confidence (from -0.0212 to -1.0153) in reconstruction attacks, combined with a 10% drop in relative reconstruction CodeBLEU similarity on average. We find that the intent inference based approach can fix more than three times the number of bugs of a locally hosted model while having little information leakage.
+              
+Conclusion:
+The LLM Firewall offers a viable approach to mitigate data exposure concerns associated with cloud-based LLMs in SE. Our approach enables users to achieve a balance between privacy requirements and the performance benefits of scalable cloud infrastructures.
+</div>
+</div>
+</li>  
+<br>
+
+           
+<li>
+<div style="text-align: justify">
 <a href="https://dl.acm.org/doi/10.1145/3844135.3845865">ATIBA: Grounded Integrity and Quality Checking for Research Papers</a>
 <br><i>Veli Karakaya, Semih Çağlar, Yusuf Yiğit Korkmaz, Eray Tüzün</i>
-<br> Proceedings of the 1st International Workshop on Automated Techniques for Integrity and Quality in Software-Engineering Research (ATIQSER 2026 co-located with ASE 2026)
+<br> The 1st International Workshop on Automated Techniques for Integrity and Quality in Software-Engineering Research (ATIQSER 2026 co-located with ASE 2026)
 <br><button data-toggle="collapse" data-target="#demo77">See Abstract</button><br>
 
             <div id="demo77" class="collapse">
