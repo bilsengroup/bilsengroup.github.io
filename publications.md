@@ -15,6 +15,34 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
+<a href="https://dl.acm.org/doi/10.1145/3803437.3807734">SERSEM: Selective Entropy-Weighted Scoring for Membership Inference in Code Language Models</a>
+<br><i>Kıvanç Kuzey Dikici, Serdar Kara, Semih Çağlar, Eray Tüzün, Sinem Sav</i>
+<br> The 34th ACM International Conference on the Foundations of Software Engineering (FSE 2026)
+<br><button data-toggle="collapse" data-target="#demo79">See Abstract</button><br>
+
+            <div id="demo79" class="collapse">
+            Context:
+As Large Language Models (LLMs) for code increasingly utilize massive, often non-permissively licensed datasets, evaluating data contamination through Membership Inference Attacks (MIAs) has become critical.
+
+Objective:
+We propose SERSEM (Selective Entropy-Weighted Scoring for Membership Inference), a novel white-box attack framework that suppresses uninformative syntactical boilerplate to amplify specific memorization signals.
+
+Methods:
+SERSEM utilizes a dual-signal methodology: first, a continuous character-level weight mask is derived through static Abstract Syntax Tree (AST) analysis, spellchecking-based multilingual logic detection, and offline linting. Second, these heuristic weights are used to pool internal transformer activations and calibrate token-level Z-scores from the output logits.
+
+Results:
+Evaluated on a 25,000-sample balanced dataset, SERSEM achieves a global AUC-ROC of 0.7913 on the StarCoder2-3B model and 0.7867 on the StarCoder2-7B model, consistently outperforming the implemented probability-based baselines Loss, Min-K% Prob, and PAC. 
+              
+Conclusion:
+Our findings demonstrate that focusing on human-centric coding anomalies provides a significantly more robust indicator of verbatim memorization than sequence-level probability averages.
+</div>
+</div>
+</li>  
+<br>
+
+          
+<li>
+<div style="text-align: justify">
 <a href="https://link.springer.com/chapter/10.1007/978-3-032-36590-3_25">LLM Firewall: Private LLM Program Repair Using Hybrid Intent Inference</a>
 <br><i>Giray Akyol, İlke Latifoğlu, Atakan Kaya, Eray Tüzün</i>
 <br> Euromicro Conference on Software Engineering and Advanced Applications (SEAA 2026)
