@@ -15,7 +15,35 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
-<a href="https://arxiv.org/abs/2604.24525">Understanding the Limits of Automated Evaluation for Code Review Bots in Practice</a>
+<a href="https://conf.researchr.org/details/ease-2026/ease-2026-posters-and-vision/1/Evaluation-of-LLM-Based-Software-Engineering-Tools-Practices-Challenges-and-Future">Evaluation of LLM-Based Software Engineering Tools: Practices, Challenges, and Future Directions</a>
+<br><i>Utku Boran Torun, Veli Karakaya, Muhammad Ali Babar, Eray Tüzün</i>
+<br> the International Conference on Evaluation and Assessment in Software Engineering (EASE 2026-Posters and Vision Track)
+<br><button data-toggle="collapse" data-target="#demo83">See Abstract</button><br>
+
+            <div id="demo83" class="collapse">
+            Context:
+Large Language Models (LLMs) are increasingly embedded in software engineering (SE) tools, powering applications such as code generation, automated code review, bug triage, and developer assistance. As these LLM-based AI4SE systems transition from experimental prototypes to widely deployed tools, the question of what it means to evaluate their behavior reliably has become both critical and unanswered. Unlike traditional SE or machine learning systems, LLM-based tools often produce open-ended, natural language outputs, admit multiple valid answers, and exhibit non-deterministic behavior across runs. These characteristics fundamentally challenge long-standing evaluation assumptions such as the existence of a single ground truth, deterministic outputs, and objective correctness.
+
+Objective:
+In this paper, we examine LLM evaluation as a general, task-dependent concept through the lens of SE tasks.
+
+Methods:
+We discuss why reliable evaluation is essential for trust, adoption, and meaningful assessment of LLM-based tools, summarize the current state of evaluation practices, including manual evaluation, benchmarks, automatic metrics, and emerging evaluation frameworks, and highlight their limitations in realistic AI4SE settings.
+
+Results:
+We then identify key challenges facing current approaches, such as hallucination detection, reproducibility, human judgment noise, and misalignment between evaluation metrics and developer needs.
+              
+Conclusion:
+Finally, we outline future directions aimed at advancing LLM evaluation toward more robust, scalable, and trustworthy methodologies, with the goal of stimulating discussion on principled evaluation practices that can keep pace with the growing role of LLMs in SE.
+</div>
+</div>
+</li>  
+<br>
+
+            
+<li>
+<div style="text-align: justify">
+<a href="https://conf.researchr.org/details/ease-2026/ease-2026-industry-papers/4/Understanding-the-Limits-of-Automated-Evaluation-for-Code-Review-Bots-in-Practice">Understanding the Limits of Automated Evaluation for Code Review Bots in Practice</a>
 <br><i>Veli Karakaya, Utku Boran Torun, Baykal Mehmet Uçar, Eray Tüzün</i>
 <br> the International Conference on Evaluation and Assessment in Software Engineering (EASE 2026-Industry Track)
 <br><button data-toggle="collapse" data-target="#demo82">See Abstract</button><br>
@@ -39,6 +67,7 @@ As a result, automated evaluation provides, at best, an approximate signal of us
 </div>
 </li>  
 <br>
+
             
 <li>
 <div style="text-align: justify">
@@ -66,6 +95,7 @@ Ultimately, our work highlights a critical gap in tooling and calls for the deve
 </div>
 </li>  
 <br>
+
             
 <li>
 <div style="text-align: justify">
