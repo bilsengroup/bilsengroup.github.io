@@ -15,6 +15,34 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
+<a href="https://dl.acm.org/doi/10.1145/3844135.3845865">ATIBA: Grounded Integrity and Quality Checking for Research Papers</a>
+<br><i>Veli Karakaya, Semih Çağlar, Yusuf Yiğit Korkmaz, Eray Tüzün</i>
+<br> Proceedings of the 1st International Workshop on Automated Techniques for Integrity and Quality in Software-Engineering Research (ATIQSER 2026 co-located with ASE 2026)
+<br><button data-toggle="collapse" data-target="#demo77">See Abstract</button><br>
+
+            <div id="demo77" class="collapse">
+            Context:
+Checking a manuscript's reference integrity, its compliance with a target venue's specific submission rules, and its adherence to community reporting standards is manual, repetitive, and different for every venue so in practice it is done inconsistently or skipped.
+
+Objective:
+We present ATIBA, a tool that runs five grounded integrity and quality checks on a manuscript: a reference-integrity check that verifies each citation against bibliographic sources and flags retracted or unfindable references; a venue/track compliance check that derives submission criteria directly from a venue's own call-for-papers page and evaluates the manuscript against them, each verdict anchored to a verbatim quote from that page; an empirical-standards compliance check against the ACM SIGSOFT Empirical Standards, with a hallucination defence that discards any evidence quote it cannot locate verbatim in the manuscript; a multi-mode AI review (venue-specific, formal, and page-anchored annotation) powered by GPT-5.4 through Azure OpenAI; and a citation-suggestion feature that proposes candidate references for a manuscript and verifies each against bibliographic sources before it is shown to the user.
+
+Methods:
+All five checks are designed around the same principle: an LLM is only trusted to judge, never to invent the evidence it judges against. We evaluated ATIBA through a moderated user study with 13 non-author participants.
+
+Results:
+Agreement across the six survey items ranged from 69% to 92%, with a mean of 85%, providing initial evidence of positive perceived usefulness across the evaluated workflows.
+              
+Conclusion:
+These findings establish perceived usefulness; objective accuracy remains to be measured.
+</div>
+</div>
+</li>  
+<br>
+
+      
+<li>
+<div style="text-align: justify">
 <a href="https://www.researchgate.net/publication/403258864_Fixpad_Automated_Bug_Fix_Verification_Using_LLM_Agents">Fixpad++: Automated Bug Fix Verification Using LLM Agents</a>
 <br><i>Mustafa Özkan İr, Mehmet Dedeler, Anil Koyuncu, Eray Tüzün</i>
 <br> 3rd ACM/IEEE International Conference on AI-powered Software (AIware 2026)
