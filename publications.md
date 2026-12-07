@@ -15,6 +15,33 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
+<a href="https://arxiv.org/abs/2604.24525">Understanding the Limits of Automated Evaluation for Code Review Bots in Practice</a>
+<br><i>Veli Karakaya, Utku Boran Torun, Baykal Mehmet Uçar, Eray Tüzün</i>
+<br> the International Conference on Evaluation and Assessment in Software Engineering (EASE 2026-Industry Track)
+<br><button data-toggle="collapse" data-target="#demo82">See Abstract</button><br>
+
+            <div id="demo82" class="collapse">
+            Context:
+Automated code review (ACR) bots are increasingly used in industrial software development to assist developers during pull request (PR) review. As adoption grows, a key challenge is how to evaluate the usefulness of bot-generated comments reliably and at scale. In practice, such evaluation often relies on developer actions and annotations that are shaped by contextual and organizational factors, complicating their use as objective ground truth.
+
+Objective:
+We examine the feasibility and limitations of automating the evaluation of LLM-powered ACR bots in an industrial setting. Rather than assuming strong alignment with human judgment, we investigate to what extent commonly used industrial datasets and evaluation setups support reliable automated evaluation.
+
+Methods:
+We analyze an industrial dataset from Beko comprising 2,604 bot-generated PR comments, each labeled by software engineers as useful. Two automated evaluation approaches, G-Eval and an LLM-as-a-Judge pipeline, are applied using both binary decisions and a 0–4 Likert-scale formulation, enabling a controlled comparison against developer-provided labels.
+
+Results:
+Across three LLM backends, Gemini-2.5-pro, GPT-4.1-mini, and GPT-5.2, both evaluation strategies achieve only moderate alignment with human labels. Agreement ratios range from approximately 0.44 to 0.62, with noticeable variation across models and between binary and Likert-scale formulations, indicating sensitivity to both model choice and evaluation design. Our findings highlight practical limitations in fully automating the evaluation of ACR bot comments in industrial contexts. Developer actions such as fixing or ignoring comments reflect not only comment quality, but also contextual constraints, prioritization decisions, and workflow dynamics that are difficult to capture through static artifacts.
+              
+Conclusion:
+As a result, automated evaluation provides, at best, an approximate signal of usefulness and should be interpreted with caution when used for large-scale assessment of ACR systems.
+</div>
+</div>
+</li>  
+<br>
+            
+<li>
+<div style="text-align: justify">
 <a href="https://ieeexplore.ieee.org/document/11645111">PR-Aware Automated Unit Test Generation: Challenges and Opportunities</a>
 <br><i>Vahid Haratian, Atakan Akar, Berk Çakar, Eray Tüzün</i>
 <br> IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC 2026)
