@@ -15,6 +15,33 @@ papers:
 <ul> 
 <li>
 <div style="text-align: justify">
+<a href="https://ieeexplore.ieee.org/document/11645111">PR-Aware Automated Unit Test Generation: Challenges and Opportunities</a>
+<br><i>Vahid Haratian, Atakan Akar, Berk Çakar, Eray Tüzün</i>
+<br> IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC 2026)
+<br><button data-toggle="collapse" data-target="#demo81">See Abstract</button><br>
+
+            <div id="demo81" class="collapse">
+            Context:
+Automated test generation has a substantial body of work, yet most studies focus on generating tests for complete software units (e.g., classes) and rely on metrics such as code coverage for assessment. In contrast, modern software development primarily evolves through small, targeted changes introduced in pull requests (PRs). Despite this, the crucial task of generating tests specifically for these PRs has been overlooked, and the performance of state-of-the-art tools for this purpose remains unknown.
+
+Objective:
+This study evaluates two distinct approaches for PR-aware test generation: EvoSuite, a leading search-based tool, and GPT-4o, one of the widely used large language models (LLM).
+
+Methods:
+To measure their effectiveness at validating PR-specific changes, we assess their ability to generate “fail-to-pass” (F2P) test cases-tests that fail on the code before the change and pass on the code after the change.
+
+Results:
+Our evaluation shows that EvoSuite outperformed GPT-4o, producing at least one F2P test for a significantly higher percentage of PRs (36% vs. 13%) The performance of GPT-4o was significantly hampered by a high rate of compilation errors (63%), whereas only 2% of EvoSuite's generated tests failed to run. Despite EvoSuite's relative success, our findings indicate that both tools are largely ineffective for this task, as they failed to generate any meaningful change-capturing tests for the large majority of the PRs (64%). Although in our evaluations, both generators could not achieve a high F2P ratio, and EvoSuite outperformed GPT-4o, we believe there are agentic code generation methods that hold a significant capacity.
+              
+Conclusion:
+Ultimately, our work highlights a critical gap in tooling and calls for the development of high-performance test generators tailored to the incremental nature of modern software development.
+</div>
+</div>
+</li>  
+<br>
+            
+<li>
+<div style="text-align: justify">
 <a href="https://ieeexplore.ieee.org/document/11645236">Detecting Software Requirements Smells Through Domain-Augmented Generation</a>
 <br><i>Orhun Aysan, Giray Akyol, Eray Tüzün</i>
 <br> IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC 2026)
